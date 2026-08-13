@@ -20,7 +20,7 @@ print(add(2, 3))       # 5
 
 ## Development
 
-This project has no external dependencies. To recieve test results, run:
+This project has no external dependencies. To receive test results, run:
 
 ```bash
 python -m unittest discover
